@@ -1,0 +1,2 @@
+#pragma code_page(65001)
+1 /* CREATEPROCESS_MANIFEST_RESOURCE_ID */ 24 /* RT_MANIFEST */ "D:/homework/0_basic_array/out/build/x64-debug/CMakeFiles/homework0_basic_array.dir/embed.manifest"

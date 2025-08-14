@@ -1,0 +1,3 @@
+D:/homework/0_basic_array/out/build/x64-debug/CMakeFiles/homework0_basic_array.dir
+D:/homework/0_basic_array/out/build/x64-debug/CMakeFiles/edit_cache.dir
+D:/homework/0_basic_array/out/build/x64-debug/CMakeFiles/rebuild_cache.dir

@@ -1,0 +1,7 @@
+# ninja log v6
+5	3920	7768781924392939	0_basic_array/CMakeFiles/0_basic_array.dir/0_basic_array.cpp.obj	930a5cceac0ce51
+3921	18929	7768781963561141	0_basic_array/0_basic_array.exe	d81249b8d2a0428
+4	2481	7768793478792336	build.ninja	702e470e5b3e96ab
+657	3149	7768793613149786	CMakeFiles/homework0_basic_array.dir/src/main.cpp.obj	f7d3026aa82be4cd
+6	3171	7768793606643668	CMakeFiles/homework0_basic_array.dir/src/DArray.cpp.obj	b0682d30e3665c00
+3171	51403	7768793638298063	homework0_basic_array.exe	142966a43079fe80
